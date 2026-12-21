@@ -1,1 +1,1 @@
-Cramer_Gauss_pivotamento_escalonamento_tridiagonal_Gauss-Jordan_inversão
+Aula 5 (semana 5): 47 slides (conservação por célula, matriz do modelo 1-D, Cramer e seu custo, Gauss com dedução, contagem e código, pivoteamento, Gauss-Jordan e inversa, condicionamento e Hilbert, Thomas, modelo 1-D por Thomas com convergência de ordem 2, oficina do poluente em rio), notebook executado, 8 exercícios e gabarito em aulas/aula05/. Os parâmetros A, B, D do modelo 1-D foram conferidos em North et al. (1981).

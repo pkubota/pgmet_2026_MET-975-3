@@ -1,1 +1,1 @@
-
+Aula 2 (semana 2): 48 slides (condicionamento, propagação de erros, cancelamento com dedução à mão e código completo, balanço e custo das hipóteses, Jensen, adimensionalização, grupos Pi, Euler à mão, oficina do lago), notebook executado, 6 exercícios e gabarito em aulas/aula02/.

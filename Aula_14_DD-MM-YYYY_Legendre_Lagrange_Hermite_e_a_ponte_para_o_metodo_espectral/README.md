@@ -1,0 +1,1 @@
+Legendre_Lagrange_Hermite_e_a_ponte_para_o_metodo_espectral

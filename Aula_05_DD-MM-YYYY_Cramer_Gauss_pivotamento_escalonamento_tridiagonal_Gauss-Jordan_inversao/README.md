@@ -1,0 +1,1 @@
+Cramer_Gauss_pivotamento_escalonamento_tridiagonal_Gauss-Jordan_inversão

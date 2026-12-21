@@ -1,1 +1,1 @@
-Diferencas_divididas_de_Newton_Lagrange
+Aula 7 (semana 7): 48 slides (unicidade e Vandermonde mal condicionado, Lagrange com pesos à mão, Newton por diferenças divididas e Horner, acrescentar nó e ordem dos nós, custo, erro por Rolle com cota verificada, Runge, nós de Chebyshev e constante de Lebesgue, forçante de albedo por latitude com nós equidistantes, Chebyshev e linear por partes, reservatório com interpolação inversa, ruído), notebook executado, 12 exercícios e gabarito em aulas/aula07/. O perfil de albedo da oficina é didático, não observado.

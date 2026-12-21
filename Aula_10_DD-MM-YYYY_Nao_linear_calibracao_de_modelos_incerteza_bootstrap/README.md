@@ -1,1 +1,1 @@
-	Nao_linear_calibracao_de_modelos_incerteza_bootstrap
+	Aula 10 (semana 10): 48 slides (mínimos quadrados não lineares com Gauss-Newton à mão e Levenberg-Marquardt, linearização pelo log e estrutura do erro, jacobiano numérico, incerteza linearizada e bootstrap com cobertura, calibração do EBM como caixa-preta com identificabilidade, valores singulares, perfil da SQ e experimento de resposta, estrutura do modelo e validação fora da amostra), notebook executado, 12 exercícios e gabarito em aulas/aula10/. Dados sintéticos com verdade conhecida.

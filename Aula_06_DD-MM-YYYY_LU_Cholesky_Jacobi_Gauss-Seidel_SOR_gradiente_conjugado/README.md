@@ -1,1 +1,1 @@
-LU_Cholesky_Jacobi_Gauss-Seidel_SOR_gradiente_conjugado
+Aula 6 (semana 6): 46 slides (LU com multiplicadores guardados, custo de fatorar uma vez, três cenários solares, pivoteamento PA = LU, Cholesky à mão e como saber se A é definida positiva, Jacobi, Gauss-Seidel e SOR com raio espectral e contagem prevista contra observada, gradiente conjugado, refino de malha 1-D com leis n² e n, modelo de 90 células em que Thomas ganha, oficina da condução de calor em placa 2-D com CG sem matriz e convergência de ordem 2), notebook executado, 10 exercícios e gabarito em aulas/aula06/.

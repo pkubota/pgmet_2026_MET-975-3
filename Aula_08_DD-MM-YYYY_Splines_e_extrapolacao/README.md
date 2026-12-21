@@ -1,1 +1,1 @@
-Splines_e_extrapolacao
+Aula 8 (semana 8): 48 slides (linear por partes e sua cota de erro, dedução e sistema tridiagonal do spline cúbico, exemplo à mão com insolação em três nós, natural, preso e not-a-knot, ordem do erro medida e o efeito das pontas, Runge por partes, curvatura mínima, Hermite monótono, extrapolação com polinômio, spline e tangente, reservatório e polos, forçante de albedo e sensibilidade à interpolação, ruído, custo), notebook executado, 12 exercícios e gabarito em aulas/aula08/. O perfil de albedo da oficina é didático, não observado.
